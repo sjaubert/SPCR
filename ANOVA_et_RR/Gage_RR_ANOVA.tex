@@ -68,6 +68,11 @@
 \newcommand{\gM}{\gamma_M}
 \newcommand{\gR}{\gamma_R}
 
+% Chemin du fichier depuis la racine du dépôt, en petit en bas de chaque page.
+% \jobname suit le nom du fichier compilé. Document rangé ailleurs : \renewcommand{\dossierpdf}{...}.
+\providecommand{\dossierpdf}{ANOVA\_et\_RR}
+\AddToHook{shipout/foreground}{\put(\dimexpr 14mm\relax,\dimexpr 19pt-\paperheight\relax){\tiny\ttfamily\color{gray}SPCR/\dossierpdf/\jobname.pdf}}
+
 \begin{document}
 
 {\raggedright\Huge\bfseries\color{bleu} Gage R\&R et ANOVA\par}
